@@ -12,4 +12,7 @@ total https://m3u.cl/lista/total.m3u?fbclid=IwY2xjawV3DyFleHRuA2FlbQIxMQBwZG9mBX
 androidLatinos  https://raw.githubusercontent.com/JMigue85/IPTV-SV/refs/heads/main/IPTVSV.m3u
 AndroidLatinos2 https://android-latinos.com/tv/tv.php
 meganicxgv https://meganicxgv.lat/get.php?username=Pepe&password=1234&type=m3u_plus&output=ts
+miguel85 https://raw.githubusercontent.com/JMigue85/IPTV-SV/refs/heads/main/IPTVSV.m3u
+latineInternacional  http://neorcqds.top:8080/get.php?username=8441715014002162&password=64a9b0f69d20&type=m3u_plus
+latina http://31.43.191.125:8080/get.php?username=restream&password=restream&type=m3u_plus
 
